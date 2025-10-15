@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımızda - Tadım Restaurant</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #e32a1d;
+            padding: 1rem;
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        nav {
+            margin-top: 1rem;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            margin-top: 0;
+        }
+
+        nav ul li {
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        nav ul li a:hover {
+            color: #ffdb58;
+        }
+
+        .about-us {
+            padding: 2rem;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-us h2 {
+            color: #e32a1d;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-us p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-us ul {
+            list-style-type: disc;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .about-us li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            .about-us {
+                padding: 1rem;
+            }
+
+            .about-us h2 {
+                font-size: 1.5rem;
+            }
+
+            .about-us p {
+                font-size: 1rem;
+            }
+        }
+
+        #contact-popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            border-radius: 10px;
+            text-align: center;
+            width: 80%;
+            max-width: 400px;
+        }
+
+        #contact-popup h2 {
+            margin-bottom: 10px;
+            color: #e32a1d;
+        }
+
+        #contact-popup p {
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        #contact-popup button {
+            background-color: #e32a1d;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        #contact-popup button:hover {
+            background-color: #c82317;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Tadım Restaurant</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="#" id="contact-btn">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-us">
+            <h2>Hakkımızda</h2>
+            <p>
+                Lezzetli Yemekler, 2023 yılında Mahmut Şaşmaz tarafından kurulmuş olup, sizlere en taze ve lezzetli
+                yemekleri sunmayı amaçlayan bir online yemek platformudur. Kurulduğumuz günden beri, müşteri
+                memnuniyetini en ön planda tutarak, sürekli gelişmeye ve yeniliklere açık olduk.
+            </p>
+            <p>
+                Mutfakta Serdar Yılmaz ve uzman ekibi, en kaliteli malzemeleri kullanarak, geleneksel ve modern
+                yemekleri bir araya getiriyor. Menümüzde, Türk mutfağının vazgeçilmez lezzetlerinden, dünya mutfağının
+                seçkin örneklerine kadar geniş bir yelpaze bulunmaktadır. Özellikle müşterilerimizden büyük beğeni
+                topluyoruz.
+            </p>
+            <p>
+                <strong>Misyonumuz:</strong>
+            <ul>
+                <li>Müşterilerimize en kaliteli ve lezzetli yemekleri sunmak.</li>
+                <li>Online yemek siparişi deneyimini en kolay ve keyifli hale getirmek.</li>
+                <li>Sürekli olarak kendimizi yenileyerek, sektörde öncü olmak.</li>
+                <li>Çalışanlarımızın gelişimine katkıda bulunmak ve onlara değer vermek.</li>
+                <li>Topluma ve çevreye karşı sorumluluklarımızı yerine getirmek.</li>
+            </ul>
+            </p>
+            <p>
+                <strong>Vizyonumuz:</strong>
+            <ul>
+                <li>Türkiye'nin en sevilen ve tercih edilen online yemek platformu olmak.</li>
+                <li>Yenilikçi ve özgün lezzetlerimizle, müşterilerimizin damaklarında unutulmaz tatlar bırakmak.</li>
+                <li>Sürdürülebilir ve çevreye duyarlı bir işletme olarak, topluma değer katmak.</li>
+                <li>Sektörde kalite ve güvenilirlik simgesi olmak.</li>
+                <li>Uluslararası alanda tanınan bir marka olmak.</li>
+            </ul>
+            </p>
+            <p>
+                Tadım Restaurant ailesi olarak, her zaman en iyisini sunmak için çalışıyoruz. Siz değerli
+                müşterilerimizin memnuniyeti, bizim en büyük motivasyon kaynağımızdır.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2023 Tadım Restaurant. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <div id="contact-popup">
+        <h2>İletişim</h2>
+        <p>Telefon: 596 703 9821</p>
+        <p>Email: info@tadimrestaurant.com</p>
+        <p>Adres: Tadım Restaurant, Şehir Merkezi</p>
+        <button id="close-contact-popup">Kapat</button>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const contactBtn = document.getElementById("contact-btn");
+            const contactPopup = document.getElementById("contact-popup");
+            const closeContactBtn = document.getElementById("close-contact-popup");
+
+            contactBtn.addEventListener("click", function () {
+                contactPopup.style.display = "block";
+            });
+
+            closeContactBtn.addEventListener("click", function () {
+                contactPopup.style.display = "none";
+            });
+        });
+    </script>
+</body>
+
+</html>

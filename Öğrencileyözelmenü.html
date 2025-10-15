@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tadım Restaurant</title>
+    <link rel="stylesheet" href="öğrenci.css">
+    <link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Tadım Restaurant</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li class="dropdown">
+                    <a href="hakkımızda.html">Menüler</a>
+                    <div class="dropdown-content">
+                        <a href="#">İçecekler</a>
+                        <a href="#">Öğrenciye Özel Menüler</a>
+                    </div>
+                </li>
+                <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                <li><a href="#" id="contact-btn">İletişim</a></li>
+                <li><a id="cart-btn"><i class="fas fa-shopping-cart"></i> Sepet (<span id="cart-count">0</span>)</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="food-search" placeholder="Yemek Ara..." />
+        <button type="submit">Ara</button>
+    </div>
+
+    <div class="hero">
+        <h1>Lezzetli Yemeklerin Tek Adresi Tadım Restaurant</h1>
+        <p>Lezzetli Yemeklerin tadı size bir tık uzakta...</p>
+        <a href="#" class="button">Yemekleri Keşfet</a>
+    </div>
+
+
+
+    <section class="promotion">
+        <h2>Öğrenci Kapmanyası!</h2>
+
+        <div class="menu-items">
+
+
+            <div class="menu-item" id="adana-kebap">
+                <img src="img/adana-kebap.jpg" alt="Adana Kebap" />
+                <h3>Adana Kebap + Ayran + Tatlı</h3>
+                <p>
+                    İnce kıyılmış dana etiyle yapılan, közlenmiş sebzelerle servis edilen nefis bir kebap çeşidi.
+                </p>
+
+                <span><del>450 TL</del> &nbsp; <span class="discount-price" data-price="410">410 TL</span></span>
+                <button class="order-button">Sipariş Ver</button>
+                <span class="tag">Öğrenci Dostu</span>
+            </div>
+
+
+
+            <div class="menu-item" id="tavuklu-pilav">
+                <img src="img/tavuklu-pilav.jpg" alt="Tavuklu Pilav" />
+                <h3>Tavuklu Pilav + Ayran</h3>
+                <p>
+                    Tavuk eti ve pirincin birlikte pişirilmesiyle hazırlanan bir pilav türü.
+                </p>
+                <span><del>180 TL</del> &nbsp; <span class="discount-price" data-price="140">140 TL</span></span>
+                <button class="order-button">Sipariş Ver</button>
+                <span class="tag">En Çok Tercih edilen</span>
+            </div>
+
+            <div class="menu-item" id="yaprak-sarma">
+                <img src="img/yaprak-sarma.jpg" alt="Yaprak Sarma" />
+                <h3>Yaprak Sarma + Tatlı</h3>
+                <p>
+                    İç harcının yapraklara sarılmasıyla hazırlanan bir meze veya ana yemek.
+                </p>
+                <span><del>180 TL</del> &nbsp; <span class="discount-price" data-price="120">120 TL</span></span>
+                <button class="order-button">Sipariş Ver</button>
+                <span class="tag">Popüler</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Öğrenciye Özeller</h2>
+
+        <div class="menu-items">
+            <div class="menu-item" id="icli-kofte">
+                <img src="img/icli-kofte.jpg" alt="İçli Köfte" />
+                <h3>İçli Köfte</h3>
+                <p>
+                    Bulgurun içine kıyma konularak hazırlanan, kızartılarak servis edilen bir lezzet.
+                </p>
+                <span>35 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+
+            </div>
+
+            <div class="menu-item" id="imam-bayildi">
+                <img src="img/imam-bayildi.jpg" alt="İmam Bayıldı" />
+                <h3>İmam Bayıldı</h3>
+                <p>
+                    Biber ve domatesle doldurulmuş, zeytinyağla pişirilen bir sebze yemeği.
+                </p>
+                <span>180 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+            </div>
+
+            <div class="menu-item" id="karniyarik">
+                <img src="img/karniyarik.jpg" alt="Karnıyarık" />
+                <h3>Karnıyarık</h3>
+                <p>
+                    Patlıcanın ortadan ikiye ayrılıp içine kıyma harcı doldurulmasıyla yapılan bir yemek.
+                </p>
+                <span>175 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+
+            </div>
+
+
+
+            <div class="menu-item" id="firinda-patates">
+                <img src="img/firinda-patates.jpg" alt="Fırında Patates" />
+                <h3>Fırında Patates</h3>
+                <p>
+                    Dilim patatesler fırın içerisinde 180 derecede yaklaşık 25 dakika kızartılır.
+                </p>
+                <span>45 TL</span>
+
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+
+            <div class="menu-item" id="iskender">
+                <img src="img/iskender.JPG" alt="İskender" />
+                <h3>İskender</h3>
+                <p>
+                    Yoğurt ve tereyağı ile soslanmış döner üzerine yapılan lezzetli bir yemek.
+                </p>
+
+                <span class="discount-price" data-price="350">350 TL</span></span>
+                <button class="order-button">Sipariş Ver</button>
+
+            </div>
+            <div class="menu-item" id="mevsim-salata">
+                <img src="img/mevsim-salata.jpg" alt="Mevsim Salatası" />
+                <h3>Mevsim Salatası</h3>
+                <p>
+                    Bulgurun içine kıyma konularak hazırlanan, kızartılarak servis edilen bir lezzet.
+                </p>
+                <span>65 TL</span>
+
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+            <div class="menu-item" id="kuru-fasulye">
+                <img src="img/kuru-fasulye.jpg" alt="Kuru Fasulye" />
+                <h3>Kuru Fasulye</h3>
+                <p>
+                    Kuru fasulyenin haşlanarak pişirilmesiyle oluşturulan bir yemek.
+                </p>
+                <span>180 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item" id="pide">
+                <img src="img/pide.jpg" alt="Pide" />
+                <h3>Pide</h3>
+                <p>
+                    Üzerine sucuk, peynir, kıyma veya kuşbaşı et konulan, açık/kapalı hamurlu bir yemek.
+                </p>
+                <span>160 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item" id="baklava">
+                <img src="img/baklava.jpg" alt="Baklava" />
+                <h3>Baklava</h3>
+                <p>Fıstık, şekerle ve ince yufkayla hazırlanan bir tatlı çeşidi.</p>
+                <span>50 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item" id="manti">
+                <img src="img/manti.jpg" alt="Mantı" />
+                <h3>Mantı</h3>
+                <p>
+                    İçine kıyma konulmuş hamur parçalarının kaynar suda pişirilmesiyle hazırlanan bir yemek.
+                </p>
+                <span>170 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+
+            <div class="menu-item" id="izmir-kofte">
+                <img src="img/izmir-kofte.jpg" alt="İzmir Köfte" />
+                <h3>İzmir Köfte</h3>
+                <p>
+                    İçine kıyma, soğan, maydanoz, baharat konularak kızartma ile hazırlanan bir yemek.
+                </p>
+                <span>230 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+
+            <div class="menu-item" id="etli-nohut">
+                <img src="img/etli-nohut.jpg" alt="Etli Nohut" />
+                <h3>Etli Nohut</h3>
+                <p>
+                    Nohut ve etin bir araya gelerek pişirildiği klasik Türk yemeği.
+                </p>
+                <span>135 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart" style="display: none;">
+        <button id="close-cart" style="float:right;">X</button>
+        <h2>Sepet</h2>
+        <ul id="cart-items"></ul>
+        <p id="total-price">Toplam: 0 TL</p>
+        <button id="checkout-btn">Siparişi Tamamla</button>
+    </div>
+
+    <div id="contact-popup">
+        <h2>İletişim</h2>
+        <p>Telefon: 596 703 9821</p>
+        <p>Email: info@tadimrestaurant.com</p>
+        <p>Adres:  Tadım Restaurant, Şehir Merkezi</p>
+        <button id="close-contact-popup">Kapat</button>
+    </div>
+
+
+    <footer class="footer">
+        <p>
+            &copy; Tadım Restaurant Web Sitesi |
+        </p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const cartBtn = document.getElementById("cart-btn");
+            const cartPanel = document.getElementById("cart");
+            const cartItemsList = document.getElementById("cart-items");
+            const totalPriceElement = document.getElementById("total-price");
+            const checkoutBtn = document.getElementById("checkout-btn");
+            const cartCount = document.getElementById("cart-count");
+            const closeCartBtn = document.getElementById("close-cart");
+            const contactBtn = document.getElementById("contact-btn");
+            const contactPopup = document.getElementById("contact-popup");
+            const closeContactBtn = document.getElementById("close-contact-popup");
+            const searchInput = document.getElementById("food-search"); // Yemek arama inputu
+            const menuItems = document.querySelectorAll(".menu-item"); // Tüm yemek öğeleri
+
+            let cart = [];
+
+            function updateCartUI() {
+                cartItemsList.innerHTML = "";
+                let total = 0;
+                const itemCount = {};
+
+                cart.forEach((item) => {
+                    const key = `${item.name}-${item.price}`;
+                    if (!itemCount[key]) {
+                        itemCount[key] = {
+                            ...item,
+                            count: 0
+                        };
+                    }
+                    itemCount[key].count++;
+                });
+
+                let filteredItems = Object.values(itemCount);
+
+                const cartSearchInput = document.getElementById("search-cart");
+                if (cartSearchInput && cartSearchInput.value) {
+                    const searchTerm = cartSearchInput.value.toLowerCase();
+                    filteredItems = filteredItems.filter(item => item.name.toLowerCase().includes(searchTerm));
+                }
+
+                filteredItems.forEach((item) => {
+                    const li = document.createElement("li");
+                    li.innerHTML = `
+        ${item.name} - ${item.price} TL
+        <button class="decrease-btn" data-name="${item.name}" data-price="${item.price}">-</button>
+        (${item.count})
+        <button class="increase-btn" data-name="${item.name}" data-price="${item.price}">+</button>
+        <button class="remove-btn" data-name="${item.name}" data-price="${item.price}">Kaldır</button>
+      `;
+                    cartItemsList.appendChild(li);
+                    total += item.price * item.count;
+                });
+
+                totalPriceElement.textContent = `Toplam: ${total} TL`;
+                cartCount.textContent = filteredItems.length;
+            }
+
+            function filterFoods(searchTerm) {
+                const lowerSearchTerm = searchTerm.toLowerCase();
+
+                menuItems.forEach(item => {
+                    const foodName = item.querySelector("h3").textContent.toLowerCase();
+                    if (foodName.includes(lowerSearchTerm)) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+            }
+
+            document.querySelectorAll(".order-button").forEach((button) => {
+                button.addEventListener("click", function () {
+                    const item = button.closest(".menu-item");
+                    const name = item.querySelector("h3").textContent;
+                    const priceText = item.querySelector(".discount-price") ?
+                        item.querySelector(".discount-price").dataset.price :
+                        item.querySelector("span").textContent.replace(" TL", "").replace("Toplam: ", "");
+                    const price = parseFloat(priceText);
+
+
+                    cart.push({
+                        name,
+                        price
+                    });
+                    updateCartUI();
+                    cartPanel.style.display = "block";
+
+
+                    button.classList.add("add-animation");
+                    setTimeout(() => button.classList.remove("add-animation"), 300);
+                });
+            });
+
+            cartBtn.addEventListener("click", function () {
+                cartPanel.style.display = cartPanel.style.display === "block" ? "none" : "block";
+            });
+
+            closeCartBtn.addEventListener("click", function () {
+                cartPanel.style.display = "none";
+            });
+
+            cartItemsList.addEventListener("click", function (e) {
+                const name = e.target.dataset.name;
+                const price = parseFloat(e.target.dataset.price);
+
+                if (e.target.classList.contains("remove-btn")) {
+                    cart = cart.filter(item => !(item.name === name && item.price === price));
+                }
+
+                if (e.target.classList.contains("increase-btn")) {
+                    cart.push({
+                        name,
+                        price
+                    });
+                }
+
+                if (e.target.classList.contains("decrease-btn")) {
+                    const index = cart.findIndex(item => item.name === name && item.price === price);
+                    if (index !== -1) cart.splice(index, 1);
+                }
+
+                updateCartUI();
+            });
+
+            checkoutBtn.addEventListener("click", function () {
+                if (cart.length > 0) {
+                    alert("Siparişiniz alınmıştır. Teşekkür ederiz!");
+                    cart = [];
+                    updateCartUI();
+                    cartPanel.style.display = "none";
+                } else {
+                    alert("Sepetiniz boş.");
+                }
+            });
+
+            contactBtn.addEventListener("click", function () {
+                contactPopup.style.display = "block";
+            });
+
+            closeContactBtn.addEventListener("click", function () {
+                contactPopup.style.display = "none";
+            });
+
+            if (searchInput) {
+                searchInput.addEventListener("input", function () {
+                    const searchTerm = this.value;
+                    filterFoods(searchTerm);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
